@@ -11,3 +11,10 @@ Este projeto contem um pequeno script em Python que calcula a media de uma lista
 ```bash
 python media.py
 ```
+
+## Testes
+
+```bash
+pip install pytest
+pytest
+```
